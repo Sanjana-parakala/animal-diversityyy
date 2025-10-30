@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Animal Diversity — Search</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Animal Diversity</h1>
+    <p class="subtitle">Search scientific data, images, and articles about species</p>
+    <div class="search-row">
+      <input id="searchInput" placeholder="Search by common name, scientific name, taxonomy or keyword..." />
+      <select id="filterClass">
+        <option value="">All classes</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <section id="results" class="grid"></section>
+  </main>
+
+  <!-- Detail modal -->
+  <div id="detailModal" class="modal hidden">
+    <div class="modal-content">
+      <button id="closeBtn" class="close">✕</button>
+      <div id="detailBody"></div>
+    </div>
+  </div>
+
+  <footer>
+    <small>Data sample included. Add more species to <code>data/species.json</code>.</small>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

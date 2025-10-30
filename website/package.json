@@ -1,0 +1,12 @@
+{
+  "name": "animal-diversity-website",
+  "version": "1.0.0",
+  "description": "Static sample site for animal species",
+  "private": true,
+  "scripts": {
+    "start": "node serve.js"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

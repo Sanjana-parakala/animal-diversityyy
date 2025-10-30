@@ -1,0 +1,62 @@
+[
+  {
+    "id": "panthera_leo",
+    "common_name": "Lion",
+    "scientific_name": "Panthera leo",
+    "taxonomy": {"class":"Mammalia","order":"Carnivora","family":"Felidae"},
+    "description": "Large, social cat native to Africa and India, known for its muscular build and mane (in males). Lions live in groups called prides.",
+    "images": ["images/lion.svg"],
+    "conservation_status": "Vulnerable",
+    "range": "Sub-Saharan Africa, small population in India",
+    "avg_lifespan": "10–14 years (wild)",
+    "diet": "Carnivore",
+    "articles": [
+      {"title":"Lion social structure and pride dynamics","url":"https://example.org/lion-pride","summary":"A review of pride behavior and territory dynamics.","source":"Journal of Big Cats"}
+    ]
+  },
+  {
+    "id": "megaptera_novaeangliae",
+    "common_name": "Humpback whale",
+    "scientific_name": "Megaptera novaeangliae",
+    "taxonomy": {"class":"Mammalia","order":"Cetacea","family":"Balaenopteridae"},
+    "description": "Large baleen whale famed for complex songs and long-distance migrations between feeding and breeding grounds.",
+    "images": ["images/humpback.svg"],
+    "conservation_status": "Least Concern (regional variations)",
+    "range": "Oceans worldwide",
+    "avg_lifespan": "~45–50 years",
+    "diet": "Krill and small fish",
+    "articles": [
+      {"title":"Humpback song analysis across populations","url":"https://example.org/humpback-song","summary":"Comparative study of songs from different ocean basins.","source":"Marine Biology Today"}
+    ]
+  },
+  {
+    "id": "danaus_plexippus",
+    "common_name": "Monarch butterfly",
+    "scientific_name": "Danaus plexippus",
+    "taxonomy": {"class":"Insecta","order":"Lepidoptera","family":"Nymphalidae"},
+    "description": "Famous for its long annual migration in North America. Bright orange wings with black veins and white spots.",
+    "images": ["images/monarch.svg"],
+    "conservation_status": "Depends on region",
+    "range": "Americas, migratory populations",
+    "avg_lifespan": "Several weeks to months (migratory generation)",
+    "diet": "Nectar (adults), milkweed (larvae)",
+    "articles": [
+      {"title":"Monarch migration cues and navigation","url":"https://example.org/monarchs","summary":"Mechanisms enabling long-distance navigation.","source":"Entomology Reports"}
+    ]
+  },
+  {
+    "id": "hyla_cincta",
+    "common_name": "Green tree frog",
+    "scientific_name": "Hyla cincta",
+    "taxonomy": {"class":"Amphibia","order":"Anura","family":"Hylidae"},
+    "description": "Small arboreal frog often green; found in wet habitats and forests. Climbs using toe pads.",
+    "images": ["images/treefrog.svg"],
+    "conservation_status": "Least Concern",
+    "range": "Americas",
+    "avg_lifespan": "2–5 years",
+    "diet": "Insects",
+    "articles": [
+      {"title":"Arboreal adaptations in tree frogs","url":"https://example.org/treefrog-adapt","summary":"Study of toe pad adhesion and climbing behavior.","source":"Herpetology Notes"}
+    ]
+  }
+]
